@@ -1,0 +1,101 @@
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #fffaf3;
+    color: #49352a;
+}
+
+/* FONT JUDUL */
+h1, h2, h3, .navbar-brand {
+    font-family: Georgia, serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #633d2e;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: #fffaf3;
+}
+
+.navbar .nav-link:hover {
+    color: #f2b66d;
+}
+
+/* HOME */
+.hero {
+    background-color: #f5e5d0;
+}
+
+.hero img {
+    width: 145px;
+    height: 145px;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+/* JUDUL SECTION */
+.section-title {
+    color: #633d2e;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about-section {
+    background-color: #fffaf3;
+}
+
+/* MENU */
+.menu-section {
+    background-color: #f5e5d0;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(80, 50, 30, 0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-price {
+    color: #b75b32;
+    font-weight: bold;
+}
+
+/* BUTTON */
+.btn-custom {
+    background-color: #b75b32;
+    color: white;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: #8e4227;
+    color: white;
+}
+
+/* FORM */
+.form-control {
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #633d2e;
+    color: white;
+}
